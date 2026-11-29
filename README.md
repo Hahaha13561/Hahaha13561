@@ -119,5 +119,5 @@ You need a hand with a project, feel free to reach out. I like solving random co
 
 ### Phrase of the Day
 <!-- QUOTE:START -->
-> *"These aspiring scientists never blindly memorize what they are taught or unconditionally believe in its truth, because even we ourselves doubt the truth of what we teach. -Cahit Arf."*
+> *"We must delve into our roots and reconstruct what history has divided. We can't wait for them to approach us. We must reach out to them. - Ataturk."*
 <!-- QUOTE:END -->
