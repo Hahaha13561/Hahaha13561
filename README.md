@@ -119,5 +119,5 @@ You need a hand with a project, feel free to reach out. I like solving random co
 
 ### Phrase of the Day
 <!-- QUOTE:START -->
-> *"UNIX is basically a simple operating system, but you have to be a genius to understand the simplicity. — Dennis Ritchie."*
+> *"The dead cannot speak."*
 <!-- QUOTE:END -->
