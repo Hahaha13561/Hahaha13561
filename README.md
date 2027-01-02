@@ -119,5 +119,5 @@ You need a hand with a project, feel free to reach out. I like solving random co
 
 ### Phrase of the Day
 <!-- QUOTE:START -->
-> *"UNIX is basically a simple operating system, but you have to be a genius to understand the simplicity. — Dennis Ritchie."*
+> *"We must delve into our roots and reconstruct what history has divided. We can't wait for them to approach us. We must reach out to them. - Ataturk."*
 <!-- QUOTE:END -->
